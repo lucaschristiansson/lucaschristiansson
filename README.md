@@ -11,8 +11,8 @@ Currently on an exchange semester at EPFL.
 
 ### **[PolyBazaar](https://github.com/polybazaar-project/polybazaar)**
 *An Android app that lets students rent items and offer services on campus.*
-* Collaborating in an Agile team of 7 developers, utilizing Git/GitHub for version control, CI/CD pipelines, and rigorous peer code reviews.
-* Building the frontend using Jetpack Compose and integrating Firebase to handle real-time user authentication, messaging, and the persistent storage of listings and transaction history.
+* Collaborated in an Agile team of 7 developers, utilizing Git/GitHub for version control, CI/CD pipelines, and rigorous peer code reviews.
+* Built the frontend using Jetpack Compose and integrated Firebase to handle real-time user authentication, messaging, and the persistent storage of listings and transaction history.
 
 ### **[Chat Application](https://github.com/lucaschristiansson/chat_application)**
 *A multi-threaded client-server architecture.*
